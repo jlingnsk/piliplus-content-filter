@@ -1,13 +1,1 @@
-{
-  "v": 1,
-  "keywords": [
-    "广告",
-    "营销",
-    "抽奖",
-    "标题党",
-    "引战"
-  ],
-  "scopes": ["video", "comment", "danmaku", "dynamic"],
-  "enable": true,
-  "repeatFilter": false
-}
+{"v":1,"keywords":["广告","营销","抽奖","标题党","引战"],"scopes":["video","comment","danmaku","dynamic"],"enable":true,"repeatFilter":false}
